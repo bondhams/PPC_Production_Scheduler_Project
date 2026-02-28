@@ -1,0 +1,28 @@
+# Build artifacts - do not commit compiled/published output
+Publish/Backend/
+Publish/Frontend/
+Publish/API/
+
+# Sensitive scripts containing credentials or server info
+TempDb*.ps1
+publish_deploy.ps1
+
+# OS & IDE
+.vs/
+*.user
+Thumbs.db
+.DS_Store
+
+# Node modules (if any frontend deps are local)
+node_modules/
+
+# .NET build outputs
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
